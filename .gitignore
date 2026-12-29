@@ -1,0 +1,8 @@
+# Dados pessoais: nunca vão para o GitHub
+dados/*
+!dados/.gitkeep
+*.pdf
+*.doc
+*.docx
+.claude/settings.local.json
+.env
